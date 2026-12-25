@@ -2,7 +2,7 @@
 A collection of Data Structures and Algorithms problems solved using Python, covering multiple approaches, with explanations, dry runs, and complexity analysis.
 DSA Python Practice
 
-Topics Covered
+###Topics Covered
 
 1. Python Basics
 2. Time and Space Complexity
@@ -19,7 +19,7 @@ Topics Covered
 13. Graphs
 14. Dynamic Programming
 
-Problem Documentation
+###Problem Documentation
 
 Each problem includes:
 
@@ -35,10 +35,10 @@ Each problem includes:
 10. Time Complexity
 11. Space Complexity
 
-Language
+###Language
 
 Python
 
-Purpose:
+###Purpose:
 
 To improve problem-solving skills and strengthen my understanding of Data Structures and Algorithms.
