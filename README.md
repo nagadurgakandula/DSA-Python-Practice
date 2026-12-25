@@ -39,6 +39,6 @@ Language
 
 Python
 
-Purpose
+Purpose:
 
 To improve problem-solving skills and strengthen my understanding of Data Structures and Algorithms.
