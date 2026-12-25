@@ -2,7 +2,7 @@
 
 A collection of Data Structures and Algorithms problems solved using Python, covering multiple approaches, explanations, dry runs, and time and space complexity analysis.
 
-#Topics Covered
+##Topics Covered
 
 1. Python Basics
 2. Time and Space Complexity
@@ -19,7 +19,7 @@ A collection of Data Structures and Algorithms problems solved using Python, cov
 13. Graphs
 14. Dynamic Programming
 
-Problem Documentation
+##Problem Documentation
 
 Each problem includes:
 
@@ -33,10 +33,10 @@ Each problem includes:
 - Time Complexity
 - Space Complexity
 
-Language
+##Language
 
 Python
 
-Purpose
+##Purpose
 
 To improve problem-solving skills and strengthen my understanding of Data Structures and Algorithms.
